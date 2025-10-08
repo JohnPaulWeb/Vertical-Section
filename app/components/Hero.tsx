@@ -1,4 +1,5 @@
 import Image from "next/image"
+import Scroll from "./Scroll"
 
 
 interface HeroProps {
@@ -22,11 +23,15 @@ const Hero: React.FC<HeroProps> = ({ nextSectionRef }) => {
                 <h1 className="text-6xl font-bold mb-8 text-center">BANKAI</h1>
                 <div className="text-center">
                     <p className="mb-2">Ayanokoji</p>
-                    <p className="mb-2">Kiyotaka</p>
+                    <p className="mb-2">Kiyotaka</p>    
                     <p className="mb-2">The Ultimate</p>
+                    <p>Zed</p>
                 </div>
             </div>
-            <ScrollArow
+            <Scroll targetRef={nextSectionRef} />
+            
         </section>
     )
 }
+
+export default Hero
